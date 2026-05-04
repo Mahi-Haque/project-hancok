@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+
+}
+ul,ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+/* ====================== All Common CSS END ======================= */
+
+/* Header Part Start */
+.navbar {
+  background: black;
+}
+.nav-link {
+  color: #fff;
+}
+/* Header Part End */
